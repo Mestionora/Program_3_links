@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <style>
+        img {
+            width: 600px;
+            height: 400px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        h1{
+            text-align: center;
+        }
+
+        body{
+            background-color: rgb(233, 229, 229);
+        }
+        h2 {
+            text-align: center;
+        }
+        .table{
+            margin: 50px auto;
+            width: 70%;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .table > td {
+            border: 1px solid #ddd;
+            padding: 12px 15px;
+            text-align: center;
+
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+    </head>
+    <body>
+        <h1 id="back-to-top">WEB TECHNOLOGY</h1>
+        <img src="./OIP.webp"
+            alt="Intro pic" width="600px" height="300px">
+        <h2>Table of contents</h2>
+        <table border="2" class="table">
+            <tr>
+                <td><a href="#client-server">Client/ Server</a></td>
+                <td><a href="#comp-web-app">Components of web
+                        application</a></td>
+            </tr>
+
+            <tr>
+                <td><a href="#type-web-content">Types of web content</a></td>
+                <td><a href="#http-request">HTTP-HTTP request</a></td>
+            </tr>
+
+            <tr>
+                <td><a href="#dynamic-web-page">Dynamic web pages</a></td>
+                <td><a href="#app-servers">Application Servers</a></td>
+            </tr>
+        </table>
+
+        <div>
+            <h2 id="client-server">Client/ Server</h2>
+            <img src="./server-5451985_1280.jpg" alt="Client Server"
+                width="600" height="400px">
+            <p>A client is a piece of software that runs on a device and gives
+                the user access to a server. The server provides the requested
+                services upon request from the customer. A web browser, like
+                Google Chrome or Mozilla Firefox, is a customer that asks a web
+                server for webpages.</p>
+            <p>A server is a piece of software that runs on a device and makes
+                services available to other devices which is connected to a
+                network. It receives customer requests, and handles them, also
+                provides the requested data or issues. A web server is a piece
+                of software which responds to the customer requests by storing
+                and delivering web pages and other sites via the internet.</p>
+        </div>
+
+        <div>
+            <h2 id="comp-web-app">Components of web application</h2>
+            <img src="Components-1-1024x1014.jpg" alt="Components of web application">
+            <p>Web application architecture consists of several components,
+                which can be divided into two main categories:</p>
+
+            <p>User Interface App Components: These are related to the user
+                interface and experience, such as dashboards, logs,
+                notifications, and configuration settings. They do not affect
+                the functionality of the web application.</p>
+
+            <p>Structural Components: These include the web browser (client),
+                the web application server, and the database server. These
+                components handle the functionality, control, and data storage
+                of the web application.</p>
+        </div>
+
+        <div>
+            <h2 id="type-web-content">Types of web content</h2>
+            <img src="./Web_Pages_for_Your_eCommerce_Website.png" alt="Types of web content">
+            <p>Articles & Blog Posts: Share insights, how-tos, or opinions on
+                specific topics.
+
+                Guides & Tutorials: Step-by-step instructions for solving
+                problems or learning skills.
+
+                FAQs: Answer common questions to help users quickly find
+                solutions.
+
+                White Papers & Case Studies: In-depth research or success
+                stories, often used in B2B marketing.</p>
+
+            <p>Videos: Product demos, explainer videos, vlogs, or interviews.
+
+                Podcasts: Audio content for storytelling, education, or
+                entertainment.
+
+                Infographics: Visually engaging data or concepts, often used for
+                quick understanding.
+
+                Webinars: Live or recorded sessions for training, discussion, or
+                promotion.</p>
+
+            <p>Product Pages: Showcase features, benefits, and pricing.
+
+                Landing Pages: Designed to convert visitors into leads or
+                customers.
+
+                E-commerce Listings: Detailed descriptions, images, and reviews
+                of products.
+
+                Sales Copy: Persuasive writing aimed at driving action.</p>
+        </div>
+
+        <div>
+            <h2 id="http-request">HTTP-HTTP request</h2>
+            <img src="./ImageOfHTTPRequestResponse.png" alt="HTTP-HTTP request">
+
+            <p>The start-line of an HTTP request, also known as the
+                request-line, contains three elements:</p>
+
+            <p>HTTP Method: This indicates the action to be performed on the
+                resource. Common methods include GET, POST, PUT, DELETE, HEAD,
+                OPTIONS, and CONNECT.</p>
+
+            <p>Request Target: This is usually a URL or the absolute path of
+                the resource. It can vary based on the HTTP method used. For
+                example, GET requests often use the origin form (e.g.,
+                /background.png), while CONNECT requests use the authority form
+                (e.g., developer.mozilla.org:80).</p>
+
+            <p>HTTP Version: This specifies the version of the HTTP protocol to
+                be used (e.g., HTTP/1.1).</p>
+
+            <p>Example of a request-line:</p>
+
+            <p>GET /background.png HTTP/1.1</p>
+        </div>
+
+        <div>
+            <h2 id="dynamic-web-page">Dynamic web pages</h2>
+            <img src="./dynamic.png" alt="Dynamic web pages">
+
+            <p>Dynamic web pages are web pages that are generated in real-time
+                based on user interactions or other variables. Unlike static web
+                pages, which display the same content to every visitor, dynamic
+                web pages can present different content to different users or at
+                different times.</p>
+
+            <p>Key Characteristics</p>
+
+            <p>Dynamic web pages are typically created using server-side
+                scripting languages such as PHP, ASP, ASP.NET, or Python. These
+                languages allow the server to generate HTML content dynamically
+                based on various factors such as user input, database queries,
+                or other server-side logic. For example, a dynamic web page
+                might display different content based on the user's login status
+                or preferences.</p>
+
+            <p>Client-side scripting languages like JavaScript can also be used
+                to create dynamic web pages by modifying the Document Object
+                Model (DOM) of the page after it has been loaded. This allows
+                for interactive features such as form validation, dynamic
+                content updates, and animations without requiring a full page
+                reload.</p>
+        </div>
+
+        <div>
+            <h2 id="app-servers">Application servers</h2>
+            <img src="./CA5db8QlgolfWdxjfQKcwolUn2f.jpeg" alt="Application servers">
+
+            <p>An Application Server provides a more comprehensive environment
+                for running enterprise applications. It includes both a web
+                container and an EJB (Enterprise JavaBeans) container,
+                supporting a wide range of applications, including dynamic
+                content and complex business operations. Application servers
+                handle not just HTTP, but also other protocols like RMI (Remote
+                Method Invocation) and RPC (Remote Procedure Calls), making them
+                suitable for hosting both the logic and user interface of
+                applications.</p>
+
+            <p>Web Servers and Application Servers serve distinct purposes in
+                the architecture of web and enterprise applications. Web servers
+                are ideal for serving static content and simple web applications
+                with minimal resource consumption, while application servers
+                offer a more robust environment for enterprise-level
+                applications that require complex processing, transaction
+                management, and high fault tolerance.</p>
+
+        </div>
+        <a href="#back-to-top">Back to top</a>
+    </body>
+</html>
